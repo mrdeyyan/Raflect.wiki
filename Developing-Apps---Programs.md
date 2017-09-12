@@ -31,6 +31,6 @@ class Run():
     def on_first_run(self): is run
         pass
 ```
-*Meanings:* 
-your_app = Your App name (format example = Camera Filter ; camera_filter)
+*Meanings:* <br>
+your_app = Your App name (format example = Camera Filter ; camera_filter) <br>
 Developer : (in this input you need to create database example : yourcompany.your_app.raflect)
