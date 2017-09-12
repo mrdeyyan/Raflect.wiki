@@ -34,3 +34,12 @@ class Run():
 *Meanings:* <br>
 your_app = Your App name (format example = Camera Filter ; camera_filter) <br>
 Developer : (in this input you need to create database example : yourcompany.your_app.raflect)
+<br>
+# Publish your app : 
+## NOTE : Your app must be reviewed by admins before it goes online!
+
+***
+Go to : reflact.ga/publish <br>
+Maximum App Size : `unlimited` <br>
+If you want to manage your published apps,download `App Manager` from : <br>
+raflect.ga/store/apps/dexodev.app_manager.raflect <br>
