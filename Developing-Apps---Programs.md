@@ -5,7 +5,7 @@
 2. Create folder in `apps` folder with same name of your application.
 3. Go to `your_app` directory and create these two files : `your_app.png` and `your_app.py`
 4. `your_app.png` is icon of app , `your_app.py` is your app code.
-5. Open `Raflect Studio` (program for developing Raflect apps , download on raflect.ga)
+5. Open `text editor` (such as Notepad++,Atom etc...)
 6. Write next code : 
 
 ```
